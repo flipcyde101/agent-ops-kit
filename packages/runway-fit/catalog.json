@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "runway-fit",
+      "name": "Runway Fit",
+      "lane": "W1",
+      "type": "workflow",
+      "input": "{jobSeconds, now, routes:[{id,windows:[{state,forecast:{status,depletionInSeconds},resetInSeconds}]}]}",
+      "output": "Return estimated fit, shortfall or unknown by route using the earliest supported risk window. Preserve reset-first uncertainty.",
+      "accept": "A 1500-second job gets a 600-second shortfall on a fresh 900-second window. A stale window stays unknown.",
+      "reuse": "Provider Usage forecast and Dispatch Rehearsal"
+    }
+  ]
+}

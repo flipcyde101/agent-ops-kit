@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "caseId": "case-dependency-setup",
+      "phaseTriage": {
+        "receipt": {
+          "requestId": "synthetic-req-01",
+          "id": "synthetic-build-01",
+          "status": "FAILURE",
+          "commit": "3f2a9c1d5b7e8a4c6d0f1e2b3a495867c5d4e3f2",
+          "tree": "c1d2e3f4a5b60718293a4b5c6d7e8f9012345678",
+          "profile": "node24",
+          "stepStatuses": ["SUCCESS", "FAILURE", "QUEUED"],
+          "stepExitCodes": [null, null, null],
+          "nativeTestExit": []
+        }
+      },
+      "events": [
+        { "seq": 1, "type": "case_start" },
+        { "seq": 2, "type": "harness_error", "stage": "dependencies", "reasonCode": "install-step-failed" }
+      ]
+    },
+    {
+      "caseId": "case-real-assertion",
+      "phaseTriage": {
+        "receipt": {
+          "requestId": "synthetic-req-02",
+          "id": "synthetic-build-02",
+          "status": "FAILURE",
+          "commit": "3f2a9c1d5b7e8a4c6d0f1e2b3a495867c5d4e3f2",
+          "tree": "c1d2e3f4a5b60718293a4b5c6d7e8f9012345678",
+          "profile": "node24",
+          "stepStatuses": ["SUCCESS", "SUCCESS", "FAILURE"],
+          "stepExitCodes": [null, null, null],
+          "nativeTestExit": [1]
+        }
+      },
+      "events": [
+        { "seq": 1, "type": "case_start" },
+        { "seq": 2, "type": "assertion_pass", "assertionId": "a-trim-leading" },
+        { "seq": 3, "type": "assertion_fail", "assertionId": "a-trim-trailing" },
+        { "seq": 4, "type": "native_exit", "exitCode": 1 }
+      ]
+    },
+    {
+      "caseId": "case-no-assertion-data",
+      "phaseTriage": {
+        "receipt": {
+          "requestId": "synthetic-req-03",
+          "id": "synthetic-build-03",
+          "status": "FAILURE",
+          "commit": "3f2a9c1d5b7e8a4c6d0f1e2b3a495867c5d4e3f2",
+          "tree": "c1d2e3f4a5b60718293a4b5c6d7e8f9012345678",
+          "profile": "node24",
+          "stepStatuses": ["SUCCESS", "SUCCESS", "FAILURE"],
+          "stepExitCodes": [null, null, null],
+          "nativeTestExit": []
+        }
+      },
+      "events": []
+    },
+    {
+      "caseId": "case-timeout",
+      "phaseTriage": {
+        "receipt": {
+          "requestId": "synthetic-req-04",
+          "id": "synthetic-build-04",
+          "status": "TIMEOUT",
+          "stepStatuses": ["SUCCESS", "SUCCESS", "TIMEOUT"],
+          "nativeTestExit": []
+        }
+      },
+      "events": [
+        { "seq": 1, "type": "case_start" },
+        { "seq": 2, "type": "timeout", "stage": "test" }
+      ]
+    },
+    {
+      "caseId": "case-complete-pass",
+      "expectedAssertions": ["a-trim-leading", "a-trim-trailing"],
+      "phaseTriage": {
+        "receipt": {
+          "requestId": "synthetic-req-06",
+          "id": "synthetic-build-06",
+          "status": "SUCCESS",
+          "stepStatuses": ["SUCCESS", "SUCCESS", "SUCCESS"],
+          "stepExitCodes": [null, null, null],
+          "nativeTestExit": [0]
+        }
+      },
+      "events": [
+        { "seq": 1, "type": "case_start" },
+        { "seq": 2, "type": "assertion_pass", "assertionId": "a-trim-leading" },
+        { "seq": 3, "type": "assertion_pass", "assertionId": "a-trim-trailing" },
+        { "seq": 4, "type": "native_exit", "exitCode": 0 },
+        { "seq": 5, "type": "case_end" }
+      ]
+    },
+    {
+      "caseId": "case-skipped",
+      "events": [
+        { "seq": 1, "type": "skipped", "reasonCode": "filtered-out" }
+      ]
+    }
+  ]
+}

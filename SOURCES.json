@@ -1,0 +1,110 @@
+[
+  {
+    "tool": "agentlog",
+    "repo": "https://github.com/flipcyde101/agentlog",
+    "commit": "a543d2d6a4aa580faee336b760e40c8e7930ff0b",
+    "branch": "work/factory-accepted-outcomes-20261128"
+  },
+  {
+    "tool": "ctx-pack",
+    "repo": "https://github.com/flipcyde101/ctx-pack",
+    "commit": "7f8d26c425bd894f4705fbdc082d48b4f00c8402"
+  },
+  {
+    "tool": "decision-queue",
+    "repo": "https://github.com/flipcyde101/decision-queue",
+    "commit": "1440764fec4825657c470e665ed306627d247cff"
+  },
+  {
+    "tool": "edit-collision-check",
+    "repo": "https://github.com/flipcyde101/edit-collision-check",
+    "commit": "15eb5b07a0cd03fb402068d9a1bac8ed01e94cce",
+    "factory": {
+      "monorepo": "dev-toolkit-expansion-60",
+      "branch": "work/factory-host-skill-20261128",
+      "commit": "668d57681611ea4f96f651bb41c81bcc3a246105",
+      "note": "local monorepo branch; not on GitHub"
+    }
+  },
+  {
+    "tool": "eval-case-pack",
+    "repo": "https://github.com/flipcyde101/eval-case-pack",
+    "commit": "1ccc1c15da0f18b39cfc3ac1d88b0c485e041c5c"
+  },
+  {
+    "tool": "eval-failure-attribution",
+    "repo": "https://github.com/flipcyde101/eval-failure-attribution",
+    "commit": "252447165293f2779be8def636e1fa6c7ac5275b"
+  },
+  {
+    "tool": "failed-approach-index",
+    "repo": "https://github.com/flipcyde101/failed-approach-index",
+    "commit": "77f973a3be3b162c980bb50be0a60b8e0701cc5e"
+  },
+  {
+    "tool": "grader-negative-control",
+    "repo": "https://github.com/flipcyde101/grader-negative-control",
+    "commit": "873655d2f254351f2a26971b4dc542329a2b1ee3"
+  },
+  {
+    "tool": "handoff-sync",
+    "repo": "https://github.com/flipcyde101/handoff-sync",
+    "commit": "a6f743e3075a0e70915e09648c84cb78126a1393"
+  },
+  {
+    "tool": "host-readback",
+    "repo": "https://github.com/flipcyde101/host-readback",
+    "commit": "fd6566cca5ca31646b10ba97306609b0af7e5f56",
+    "factory": {
+      "monorepo": "dev-toolkit-expansion-60",
+      "branch": "work/factory-host-skill-20261128",
+      "commit": "668d57681611ea4f96f651bb41c81bcc3a246105",
+      "note": "local monorepo branch; not on GitHub"
+    }
+  },
+  {
+    "tool": "kvdiff-ledger",
+    "repo": "https://github.com/flipcyde101/kvdiff-ledger",
+    "commit": "4fb285f3e84076edb5b637796769b527a688970e"
+  },
+  {
+    "tool": "prefixtrials",
+    "repo": "https://github.com/flipcyde101/prefixtrials",
+    "commit": "5ef6eda906cfb177f9b08d08da8583c4147c3019"
+  },
+  {
+    "tool": "rubric-agreement-check",
+    "repo": "https://github.com/flipcyde101/rubric-agreement-check",
+    "commit": "6da11475da6513af398fb92a2411aaa34dff180b"
+  },
+  {
+    "tool": "runway-fit",
+    "repo": "https://github.com/flipcyde101/runway-fit",
+    "commit": "da1aca19900a012d593833a97a97128d973b2f4a"
+  },
+  {
+    "tool": "skill-trigger-tests",
+    "repo": "https://github.com/flipcyde101/skill-trigger-tests",
+    "commit": "37059dc0772f3bce781715faa76b409209846687"
+  },
+  {
+    "tool": "skillsync",
+    "repo": "https://github.com/flipcyde101/skillsync",
+    "commit": "18f116f307375d216d38c2ddc0336002d840b3ae"
+  },
+  {
+    "tool": "task-resource-receipt",
+    "repo": "https://github.com/flipcyde101/task-resource-receipt",
+    "commit": "c70fab4dfe82ad995ebf4683ad7d97de1d47e983"
+  },
+  {
+    "tool": "tool-menu-audit",
+    "repo": "https://github.com/flipcyde101/tool-menu-audit",
+    "commit": "be748ff8ca2a053d987e6ba563e5235a04595631"
+  },
+  {
+    "tool": "toolparity",
+    "repo": "https://github.com/flipcyde101/toolparity",
+    "commit": "09d5062af1a8a4c3667db8d907e8566e1b009c4e"
+  }
+]

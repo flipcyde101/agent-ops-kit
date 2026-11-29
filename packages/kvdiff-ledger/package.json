@@ -1,0 +1,17 @@
+{
+  "name": "@drod915/kvdiff-ledger",
+  "version": "0.1.0",
+  "description": "Local telemetry ledger unifying kvdiff prompt-cache logs and CydeWorks v2 receipts with 90-day API credit pace alerts.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.20.0"
+  },
+  "bin": {
+    "kvdiff-ledger": "./bin/kvdiff-ledger.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "private": true
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "desired": {
+    "model": "demo",
+    "reasoning_effort": "medium"
+  },
+  "cases": [
+    {
+      "id": "both",
+      "schema": {
+        "properties": {
+          "model": {
+            "type": "string"
+          },
+          "reasoning_effort": {
+            "type": "string"
+          }
+        }
+      },
+      "expected": {
+        "arguments": {
+          "model": "demo",
+          "reasoning_effort": "medium"
+        },
+        "modelEvidence": "OVERRIDE_REQUESTED",
+        "guidanceCode": "MODEL_AND_EFFORT"
+      }
+    },
+    {
+      "id": "model",
+      "schema": {
+        "properties": {
+          "model": {
+            "type": "string"
+          }
+        }
+      },
+      "expected": {
+        "arguments": {
+          "model": "demo"
+        },
+        "modelEvidence": "OVERRIDE_REQUESTED",
+        "guidanceCode": "MODEL_ONLY"
+      }
+    },
+    {
+      "id": "effort",
+      "schema": {
+        "properties": {
+          "reasoning_effort": {
+            "type": "string"
+          }
+        }
+      },
+      "expected": {
+        "arguments": {
+          "reasoning_effort": "medium"
+        },
+        "modelEvidence": "HOST_DEFAULT_UNVERIFIED",
+        "guidanceCode": "EFFORT_ONLY"
+      }
+    },
+    {
+      "id": "none",
+      "schema": {
+        "properties": {}
+      },
+      "expected": {
+        "arguments": {},
+        "modelEvidence": "HOST_DEFAULT_UNVERIFIED",
+        "guidanceCode": "NO_OVERRIDES"
+      }
+    }
+  ]
+}

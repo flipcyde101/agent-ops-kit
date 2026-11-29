@@ -1,0 +1,56 @@
+{
+  "fixtureId": "fix-auth-parity-09",
+  "hosts": [
+    {
+      "id": "claude-desktop",
+      "reads": [
+        {
+          "transport": "mcp",
+          "fixtureId": "fix-auth-parity-09",
+          "status": "pass",
+          "observedAt": "2026-11-27T16:10:00Z"
+        },
+        {
+          "transport": "cli",
+          "fixtureId": "fix-auth-parity-09",
+          "status": "pass",
+          "observedAt": "2026-11-27T16:10:05Z"
+        }
+      ]
+    },
+    {
+      "id": "codex-cli",
+      "reads": [
+        {
+          "transport": "mcp",
+          "fixtureId": "fix-auth-parity-09",
+          "status": "fail",
+          "observedAt": "2026-11-27T16:11:00Z"
+        },
+        {
+          "transport": "cli",
+          "fixtureId": "fix-auth-parity-09",
+          "status": "pass",
+          "observedAt": "2026-11-27T16:11:10Z"
+        },
+        {
+          "transport": "mcp",
+          "fixtureId": "fix-unrelated-01",
+          "status": "pass",
+          "observedAt": "2026-11-27T16:12:00Z"
+        }
+      ]
+    },
+    {
+      "id": "cursor-ide",
+      "reads": [
+        {
+          "transport": "mcp",
+          "fixtureId": "fix-unrelated-01",
+          "status": "pass",
+          "observedAt": "2026-11-27T16:12:30Z"
+        }
+      ]
+    }
+  ]
+}

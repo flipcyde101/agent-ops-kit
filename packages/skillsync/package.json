@@ -1,0 +1,32 @@
+{
+  "name": "skillsync",
+  "version": "0.1.0",
+  "description": "Audit, diff, and sync local AI agent skill directories across Codex, Gemini, and Claude.",
+  "type": "module",
+  "bin": {
+    "skillsync": "./bin/skillsync.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "keywords": [
+    "skills",
+    "codex",
+    "claude",
+    "gemini",
+    "cli",
+    "sync",
+    "audit"
+  ],
+  "license": "MIT",
+  "private": true
+}

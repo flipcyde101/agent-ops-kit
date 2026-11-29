@@ -1,0 +1,33 @@
+{
+  "ownedPids": [4100, 4108],
+  "samples": [
+    {
+      "pid": 9001,
+      "phase": "compile",
+      "at": "2026-11-27T09:00:00Z",
+      "rssBytes": 536870912,
+      "scratchBytes": 104857600
+    },
+    {
+      "pid": 4100,
+      "phase": "compile",
+      "at": "2026-11-27T09:00:00Z",
+      "rssBytes": 67108864,
+      "scratchBytes": 10485760
+    },
+    {
+      "pid": 4108,
+      "phase": "compile",
+      "at": "2026-11-27T09:00:00Z",
+      "rssBytes": 33554432,
+      "scratchBytes": 4194304
+    },
+    {
+      "pid": 4100,
+      "phase": "test",
+      "at": "2026-11-27T09:00:30Z",
+      "rssBytes": 83886080,
+      "scratchBytes": null
+    }
+  ]
+}

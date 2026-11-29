@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "packId": "synthetic-pack-alpha",
+  "packVersion": 1,
+  "expectedPrivateManifestDigest": "58ad3cce06b5e7fbe83ed99e89306b274fdc26b0b4e90d60271836168832b295",
+  "cases": [
+    {
+      "caseId": "case-001",
+      "prompt": "The slugify helper keeps a trailing dash when the title ends with punctuation. Make slugify trim it and keep existing behavior for other inputs.",
+      "source": {
+        "kind": "commit",
+        "baseSha": "1111111111111111111111111111111111111111",
+        "treeSha": "2222222222222222222222222222222222222222"
+      },
+      "candidateConstraints": {
+        "allowedPaths": ["src/*"],
+        "forbiddenPaths": ["test/*", ".github/*"],
+        "maxChangedFiles": 5,
+        "timeoutMs": 600000,
+        "allowNetwork": false
+      },
+      "fixtureIds": ["fixture-slug-trailing", "fixture-slug-unicode"],
+      "graderManifestId": "private-manifest-alpha"
+    },
+    {
+      "caseId": "case-002",
+      "prompt": "The config loader accepts a negative retry count. Reject it with a clear error and keep zero valid.",
+      "source": {
+        "kind": "content",
+        "contentSha256": "3333333333333333333333333333333333333333333333333333333333333333"
+      },
+      "candidateConstraints": {
+        "allowedPaths": ["src/config/*"],
+        "forbiddenPaths": ["test/*"],
+        "maxChangedFiles": 3,
+        "timeoutMs": 300000
+      },
+      "fixtureIds": ["fixture-retry-negative"],
+      "graderManifestId": "private-manifest-alpha"
+    }
+  ],
+  "privateGrader": {
+    "manifestId": "private-manifest-alpha",
+    "salt": "synthetic-salt-0001",
+    "entries": [
+      {
+        "caseId": "case-001",
+        "fixSha": "4444444444444444444444444444444444444444",
+        "testPatchSha256": "5555555555555555555555555555555555555555555555555555555555555555",
+        "testFiles": ["test/slugify.hidden.test.mjs"],
+        "graderNotes": "Hidden check asserts the dash trim on titles ending with an exclamation mark."
+      },
+      {
+        "caseId": "case-002",
+        "fixSha": "6666666666666666666666666666666666666666",
+        "testPatchSha256": "7777777777777777777777777777777777777777777777777777777777777777",
+        "testFiles": ["test/config.hidden.test.mjs"],
+        "graderNotes": "Hidden check asserts the error for retry count minus one."
+      }
+    ]
+  }
+}

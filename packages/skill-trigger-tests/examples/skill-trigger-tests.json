@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {
+      "id": "near-miss-clean",
+      "expected": [],
+      "observed": []
+    },
+    {
+      "id": "near-miss-false-positive",
+      "expected": [],
+      "observed": ["verify-an-ai-answer"]
+    },
+    {
+      "id": "single-trigger-collision",
+      "expected": ["check-a-number"],
+      "observed": ["check-a-number", "compare-options-fairly"]
+    },
+    {
+      "id": "single-trigger-miss",
+      "expected": ["plan-an-undo"],
+      "observed": []
+    }
+  ]
+}

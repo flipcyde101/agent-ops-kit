@@ -1,0 +1,54 @@
+{
+  "decisions": [
+    {
+      "id": "dec-port-policy",
+      "question": "Pin local dashboard to fixed loopback port?",
+      "state": "open",
+      "evidence": null
+    },
+    {
+      "id": "dec-schema-v2",
+      "question": "Freeze W3 receipt JSON keys?",
+      "state": "open",
+      "evidence": "contract-review.json"
+    },
+    {
+      "id": "dec-node-version",
+      "question": "Use Node 24 built-ins only?",
+      "state": "resolved",
+      "evidence": "AGENTS.md"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-receipt-writer",
+      "state": "blocked",
+      "decisionIds": ["dec-schema-v2"]
+    },
+    {
+      "id": "task-receipt-cli",
+      "state": "blocked",
+      "decisionIds": ["dec-schema-v2", "dec-node-version"]
+    },
+    {
+      "id": "task-receipt-verify",
+      "state": "waiting",
+      "decisionIds": ["dec-schema-v2"]
+    },
+    {
+      "id": "task-dashboard-bind",
+      "state": "blocked",
+      "decisionIds": ["dec-port-policy"]
+    },
+    {
+      "id": "task-dashboard-smoke",
+      "state": "blocked",
+      "decisionIds": ["dec-port-policy"]
+    },
+    {
+      "id": "task-paused-cleanup",
+      "state": "paused",
+      "decisionIds": ["dec-port-policy"]
+    }
+  ]
+}

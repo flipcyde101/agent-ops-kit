@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "tool-menu-audit",
+      "name": "Tool Menu Audit",
+      "lane": "W2",
+      "type": "workflow",
+      "input": "{catalogs:[{id,tools:[{name,schema}]}],observedCalls:[{server,tool}]}",
+      "output": "Measure UTF-8 schema bytes and separate used from unobserved definitions by server.",
+      "accept": "Large uncalled definition contributes bytes but remains only a deferral candidate.",
+      "reuse": "AgentLog and PrefixTrials"
+    }
+  ]
+}

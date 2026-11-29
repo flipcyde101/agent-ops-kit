@@ -1,0 +1,52 @@
+{
+  "jobs": [
+    {
+      "id": "builder-a",
+      "repository": "D:\\Repos\\CoreService",
+      "paths": ["src/auth/login.mjs"],
+      "symbols": [],
+      "resources": []
+    },
+    {
+      "id": "builder-b",
+      "repository": "d:/repos/coreservice/",
+      "paths": ["src/auth"],
+      "symbols": [],
+      "resources": []
+    },
+    {
+      "id": "reviewer-c",
+      "repository": "D:\\Repos\\CoreService",
+      "paths": ["src/auth"],
+      "symbols": [],
+      "resources": []
+    }
+  ],
+  "registry": {
+    "authoritative": true,
+    "source": "factory-registry",
+    "claims": [
+      {
+        "jobId": "builder-a",
+        "role": "writer",
+        "repository": "D:\\Repos\\CoreService",
+        "base": { "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" },
+        "paths": ["src/auth/login.mjs"]
+      },
+      {
+        "jobId": "builder-b",
+        "role": "writer",
+        "repository": "d:/repos/coreservice/",
+        "base": { "commit": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" },
+        "paths": ["src/auth"]
+      },
+      {
+        "jobId": "reviewer-c",
+        "role": "reviewer",
+        "repository": "D:\\Repos\\CoreService",
+        "base": { "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" },
+        "paths": ["src/auth"]
+      }
+    ]
+  }
+}

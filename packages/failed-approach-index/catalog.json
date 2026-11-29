@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "failed-approach-index",
+      "name": "Failed Approach Index",
+      "lane": "W2",
+      "type": "workflow",
+      "input": "{prior:[{revision,approachId,testId,outcome,reason}],candidate:{revision,approachId,testId}}",
+      "output": "Find applicable failed approaches with exact evidence and identify changed assumptions.",
+      "accept": "Same approach and test on the same revision recommends inspecting prior evidence. Changed revision shows historical evidence separately.",
+      "reuse": "ReproKit receipts"
+    }
+  ]
+}

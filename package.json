@@ -1,0 +1,22 @@
+{
+  "name": "agent-ops-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local CLI tools for people running coding agents: usage logs, context packs, skill sync, handoffs, eval cases and grader controls.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "agent-ops-kit": "./bin/agent-ops-kit.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "node -e \"console.log('nothing to build')\"",
+    "test": "npm test --workspaces --if-present",
+    "list": "node bin/agent-ops-kit.mjs --list"
+  }
+}

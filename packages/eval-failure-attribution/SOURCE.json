@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "command": "eval-failure-attribution",
+  "sourceCommit": "caea965d2a05fe38bf7a8bbda55a8285f415979b",
+  "sourceTree": "4229dbab5c0a1ff1d9b84749e78ec57bd55f306f",
+  "expectedExampleStatus": "fail",
+  "blobs": [
+    {
+      "path": ".gitattributes",
+      "oid": "6313b56c57848efce05faa7aa7e901ccfc2886ea"
+    },
+    {
+      "path": ".gitignore",
+      "oid": "27fcb44c3e17b01e89b3c06f5f677d7cfb4b0b4c"
+    },
+    {
+      "path": "cli.mjs",
+      "oid": "693c2015e51dfc6dd0690194e1c87403ac20bfb4"
+    },
+    {
+      "path": "src/contract.mjs",
+      "oid": "b358cf78d0c6a951356ef11de623ffd840c908fa"
+    },
+    {
+      "path": "src/tools/eval-failure-attribution.mjs",
+      "oid": "036d73742de9ac880581e1a84a05133f061729d2"
+    },
+    {
+      "path": "test/eval-failure-attribution.test.mjs",
+      "oid": "fd236ac79aea2db93e27c4d5b415648d4b67e4ff"
+    },
+    {
+      "path": "examples/eval-failure-attribution.json",
+      "oid": "4443f8024bbef8e4e7f233d78d0703c07063ada0"
+    }
+  ]
+}

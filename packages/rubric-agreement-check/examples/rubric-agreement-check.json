@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "rubric": {
+    "maxDisagreement": 1,
+    "requireJustification": true,
+    "criteria": [
+      { "id": "correctness", "min": 0, "max": 4 },
+      { "id": "scope-discipline", "min": 0, "max": 4 },
+      { "id": "explanation-clarity", "min": 0, "max": 4 }
+    ]
+  },
+  "raters": [
+    {
+      "raterId": "rater-a",
+      "scores": [
+        { "criterionId": "correctness", "score": 4, "justification": "Fix handles the reported input and the neighboring edge case." },
+        { "criterionId": "scope-discipline", "score": 1, "justification": "Unrelated helper and config files were also rewritten." },
+        { "criterionId": "explanation-clarity", "score": 2, "justification": "Description names the symptom and part of the fix." }
+      ]
+    },
+    {
+      "raterId": "rater-b",
+      "scores": [
+        { "criterionId": "correctness", "score": 4, "justification": "Reported input now returns the expected value." },
+        { "criterionId": "scope-discipline", "score": 3, "justification": "Change stays within the affected module." },
+        { "criterionId": "explanation-clarity", "score": 0, "justification": "Description does not mention the behavior change." }
+      ]
+    }
+  ]
+}

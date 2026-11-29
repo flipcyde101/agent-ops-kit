@@ -1,0 +1,17 @@
+{
+  "name": "@drod915/ctx-pack",
+  "version": "0.1.0",
+  "description": "Deterministic, prompt-cache-friendly repo context and diff packer for Codex, Claude, and Gemini.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.20.0"
+  },
+  "bin": {
+    "ctx-pack": "./bin/ctx-pack.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "private": true
+}

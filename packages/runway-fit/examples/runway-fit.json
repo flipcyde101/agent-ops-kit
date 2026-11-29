@@ -1,0 +1,70 @@
+{
+  "jobSeconds": 1500,
+  "now": "2026-11-27T16:00:00Z",
+  "routes": [
+    {
+      "id": "route-shortfall",
+      "windows": [
+        {
+          "pool": "primary",
+          "window": "five-hour",
+          "state": "fresh",
+          "forecast": {
+            "status": "estimated",
+            "depletionInSeconds": 900
+          },
+          "resetInSeconds": 3600
+        },
+        {
+          "pool": "primary",
+          "window": "weekly",
+          "state": "fresh",
+          "forecast": {
+            "status": "estimated",
+            "depletionInSeconds": 14400
+          },
+          "resetInSeconds": 86400
+        }
+      ]
+    },
+    {
+      "id": "route-stale",
+      "windows": [
+        {
+          "state": "stale",
+          "forecast": {
+            "status": "supported",
+            "depletionInSeconds": 3600
+          },
+          "resetInSeconds": 7200
+        }
+      ]
+    },
+    {
+      "id": "route-reset-first",
+      "windows": [
+        {
+          "state": "fresh",
+          "forecast": {
+            "status": "supported",
+            "depletionInSeconds": 900
+          },
+          "resetInSeconds": 600
+        }
+      ]
+    },
+    {
+      "id": "route-fit",
+      "windows": [
+        {
+          "state": "fresh",
+          "forecast": {
+            "status": "supported",
+            "depletionInSeconds": 2400
+          },
+          "resetInSeconds": 3600
+        }
+      ]
+    }
+  ]
+}

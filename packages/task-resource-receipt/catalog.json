@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "task-resource-receipt",
+      "name": "Task Resource Receipt",
+      "lane": "W3",
+      "type": "workflow",
+      "input": "{ownedPids:[number],samples:[{pid,phase,at,rssBytes,scratchBytes}]}",
+      "output": "Summarize observed process-tree memory and scratch estimates by phase and timestamp, labeling missing measurements.",
+      "accept": "Unowned PID observations are excluded. Simultaneous samples are combined and incomplete measurements stay explicit.",
+      "reuse": "Factory profile-tests and MemSentinel"
+    }
+  ]
+}

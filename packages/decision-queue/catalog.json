@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "decision-queue",
+      "name": "Decision Queue",
+      "lane": "W3",
+      "type": "workflow",
+      "input": "{tasks:[{id,state,decisionIds}],decisions:[{id,question,state,evidence}]}",
+      "output": "Rank unresolved decisions by tasks they directly unblock, with ties stable and other blockers visible.",
+      "accept": "A decision shared by three sole-blocker tasks ranks above one that unblocks two. Paused work is excluded.",
+      "reuse": "Scope Ledger and job records"
+    }
+  ]
+}

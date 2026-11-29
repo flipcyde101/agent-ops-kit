@@ -1,0 +1,43 @@
+{
+  "jobs": [
+    {
+      "id": "worktree-auth-a",
+      "repository": "D:\\Repos\\CoreService",
+      "paths": [
+        "src/auth/login.mjs"
+      ],
+      "symbols": [
+        "verifySessionToken"
+      ],
+      "resources": [
+        "db:auth-test"
+      ]
+    },
+    {
+      "id": "worktree-auth-b",
+      "repository": "d:/repos/coreservice/",
+      "paths": [
+        "src/auth"
+      ],
+      "symbols": [
+        "verifySessionToken"
+      ],
+      "resources": [
+        "port:4100"
+      ]
+    },
+    {
+      "id": "unrelated-repo-job",
+      "repository": "D:\\Repos\\BillingService",
+      "paths": [
+        "src/auth/login.mjs"
+      ],
+      "symbols": [
+        "verifySessionToken"
+      ],
+      "resources": [
+        "db:auth-test"
+      ]
+    }
+  ]
+}

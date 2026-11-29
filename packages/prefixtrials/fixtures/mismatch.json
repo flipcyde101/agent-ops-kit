@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "baseline": {
+    "provider": "synthetic",
+    "model": "m",
+    "phase": "warm",
+    "intervalMs": 10,
+    "toolOrder": [
+      "a",
+      "b"
+    ]
+  },
+  "factor": "toolOrder",
+  "variantOrder": [
+    "b",
+    "a"
+  ],
+  "observations": {
+    "AA1": {
+      "provider": "synthetic",
+      "model": "m",
+      "phase": "warm",
+      "intervalMs": 10,
+      "toolOrder": [
+        "a",
+        "b"
+      ],
+      "promptTokens": 9000,
+      "cacheReadTokens": 8000
+    },
+    "AA2": {
+      "provider": "synthetic",
+      "model": "m",
+      "phase": "warm",
+      "intervalMs": 10,
+      "toolOrder": [
+        "a",
+        "b"
+      ],
+      "promptTokens": 9000,
+      "cacheReadTokens": 8000
+    },
+    "AB1": {
+      "provider": "synthetic",
+      "model": "m",
+      "phase": "warm",
+      "intervalMs": 10,
+      "toolOrder": [
+        "a",
+        "b"
+      ],
+      "promptTokens": 9000,
+      "cacheReadTokens": 8000
+    },
+    "AB2": {
+      "provider": "synthetic",
+      "model": "other",
+      "phase": "warm",
+      "intervalMs": 10,
+      "toolOrder": [
+        "b",
+        "a"
+      ],
+      "promptTokens": 9000,
+      "cacheReadTokens": null
+    }
+  }
+}

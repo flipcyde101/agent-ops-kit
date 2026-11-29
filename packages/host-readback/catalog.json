@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "host-readback",
+      "name": "Host Readback",
+      "lane": "W4",
+      "type": "workflow",
+      "input": "{fixtureId,hosts:[{id,reads:[{transport,fixtureId,status,observedAt}]}]}",
+      "output": "Summarize explicitly observed MCP and CLI outcomes by client and fixture.",
+      "accept": "A failed MCP read with proven CLI fallback stays distinguishable. A different fixture is ignored.",
+      "reuse": "ToolParity supported transports"
+    }
+  ]
+}

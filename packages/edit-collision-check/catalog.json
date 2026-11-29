@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "edit-collision-check",
+      "name": "Edit Collision Check",
+      "lane": "W1",
+      "type": "workflow",
+      "input": "{jobs:[{id,repository,paths:[string],symbols:[string],resources:[string]}]}",
+      "output": "Find pairwise intersections within one repository, including shared declared resources and ancestor paths.",
+      "accept": "Two worktrees targeting the same symbol are flagged. Identical paths in unrelated repos are separate.",
+      "reuse": "Factory job declarations"
+    }
+  ]
+}

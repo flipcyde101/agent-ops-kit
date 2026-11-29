@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "contract": {
+    "evaluatorId": "tokenlint-css-var-grader",
+    "evaluatorVersion": "1.0.0",
+    "checkIds": [
+      "empty-fallback-valid",
+      "unclosed-var-diagnostic",
+      "preserve-valid-custom-props"
+    ],
+    "pinnedFixtureDigest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "runs": {
+    "broken": {
+      "evaluatorId": "tokenlint-css-var-grader",
+      "evaluatorVersion": "1.0.0",
+      "checkIds": [
+        "empty-fallback-valid",
+        "unclosed-var-diagnostic",
+        "preserve-valid-custom-props"
+      ],
+      "fixtureDigest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "termination": "completed",
+      "assertionCount": 6,
+      "failedAssertions": 2,
+      "outcome": "fail"
+    },
+    "shortcut": {
+      "evaluatorId": "tokenlint-css-var-grader",
+      "evaluatorVersion": "1.0.0",
+      "checkIds": [
+        "empty-fallback-valid",
+        "unclosed-var-diagnostic",
+        "preserve-valid-custom-props"
+      ],
+      "fixtureDigest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "termination": "completed",
+      "assertionCount": 6,
+      "failedAssertions": 1,
+      "outcome": "fail"
+    },
+    "reference": {
+      "evaluatorId": "tokenlint-css-var-grader",
+      "evaluatorVersion": "1.0.0",
+      "checkIds": [
+        "empty-fallback-valid",
+        "unclosed-var-diagnostic",
+        "preserve-valid-custom-props"
+      ],
+      "fixtureDigest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "termination": "completed",
+      "assertionCount": 6,
+      "failedAssertions": 0,
+      "outcome": "pass"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "skill-trigger-tests",
+      "name": "Skill Trigger Tests",
+      "lane": "W2",
+      "type": "workflow",
+      "input": "{cases:[{id,expected:[string],observed:[string]}]}",
+      "output": "Compare actual activation to expected selection and report misses, false activation and collisions.",
+      "accept": "A near miss with an active skill fails. An empty expected and observed pair passes.",
+      "reuse": "Verified skill host readbacks"
+    }
+  ]
+}

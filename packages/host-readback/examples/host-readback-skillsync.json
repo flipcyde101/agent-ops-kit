@@ -1,0 +1,77 @@
+{
+  "fixtureId": "fix-skillsync-identity-01",
+  "hosts": [
+    {
+      "id": "codex-desktop",
+      "reads": [
+        {
+          "transport": "cli",
+          "fixtureId": "fix-skillsync-identity-01",
+          "status": "pass",
+          "observedAt": "2026-11-28T09:00:00Z"
+        }
+      ]
+    }
+  ],
+  "skillSync": {
+    "expected": {
+      "hostId": "codex-desktop",
+      "skillId": "check-a-number",
+      "resolvedPathId": "path:codex-skills/check-a-number",
+      "folderHash": "1111111111111111111111111111111111111111111111111111111111111111",
+      "entrypointHash": "2222222222222222222222222222222222222222222222222222222222222222"
+    },
+    "results": [
+      {
+        "schema": "skillsync.identity-result/1",
+        "ok": true,
+        "status": "verified",
+        "hostNativeVerified": true,
+        "receiptId": "receipt-0001",
+        "skillId": "check-a-number",
+        "hostId": "codex-desktop",
+        "installed": {
+          "state": "present",
+          "hostId": "codex-desktop",
+          "resolvedPathId": "path:codex-skills/check-a-number",
+          "algorithm": "sha256",
+          "folderHash": "1111111111111111111111111111111111111111111111111111111111111111",
+          "entrypointHash": "2222222222222222222222222222222222222222222222222222222222222222"
+        },
+        "source": {
+          "state": "present",
+          "reviewRef": "review:skill-source-0007",
+          "algorithm": "sha256",
+          "folderHash": "3333333333333333333333333333333333333333333333333333333333333333",
+          "entrypointHash": "2222222222222222222222222222222222222222222222222222222222222222"
+        },
+        "comparison": {
+          "state": "compared",
+          "folderHashEqual": false,
+          "entrypointHashEqual": true,
+          "changedFiles": ["references/local-notes.md"],
+          "customizationDeclared": true
+        },
+        "channels": {
+          "metadata": { "state": "observed", "countsForHost": false },
+          "explicitFileRead": { "state": "observed", "countsForHost": false },
+          "nativeDiscovery": { "state": "observed", "countsForHost": true },
+          "behavioralObservation": { "state": "not-observed", "countsForHost": false }
+        }
+      }
+    ]
+  },
+  "cliProvenance": {
+    "expected": {
+      "resolvedLocationId": "loc:node-global/bin/example-cli",
+      "packageVersion": "2.4.1",
+      "sha256": "4444444444444444444444444444444444444444444444444444444444444444"
+    },
+    "observed": {
+      "exists": true,
+      "resolvedLocationId": "loc:node-global/bin/example-cli",
+      "packageVersion": "2.4.1",
+      "sha256": "4444444444444444444444444444444444444444444444444444444444444444"
+    }
+  }
+}

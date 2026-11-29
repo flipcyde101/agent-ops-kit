@@ -1,0 +1,30 @@
+{
+  "prior": [
+    {
+      "revision": "rev-a1b2c3",
+      "approachId": "cache-invalidation-v2",
+      "testId": "auth/session-refresh.test.mjs",
+      "outcome": "failed",
+      "reason": "Stale read after concurrent rotation returned expired token"
+    },
+    {
+      "revision": "rev-9f8e7d",
+      "approachId": "cache-invalidation-v2",
+      "testId": "auth/session-refresh.test.mjs",
+      "outcome": "failed",
+      "reason": "Clock skew window caused premature eviction under load"
+    },
+    {
+      "revision": "rev-a1b2c3",
+      "approachId": "token-bucket-v1",
+      "testId": "auth/session-refresh.test.mjs",
+      "outcome": "failed",
+      "reason": "Burst limit rejected valid retry"
+    }
+  ],
+  "candidate": {
+    "revision": "rev-a1b2c3",
+    "approachId": "cache-invalidation-v2",
+    "testId": "auth/session-refresh.test.mjs"
+  }
+}

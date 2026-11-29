@@ -1,0 +1,17 @@
+{
+  "name": "@drod915/handoff-sync",
+  "version": "0.1.0",
+  "description": "Local-only Gemini-to-Codex handoff manifest packager, SHA-256 verifier, and copy-ready prompt generator.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.20.0"
+  },
+  "bin": {
+    "handoff-sync": "./bin/handoff-sync.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "private": true
+}

@@ -1,0 +1,10 @@
+{
+  "name": "prefixtrials",
+  "version": "0.1.0",
+  "description": "",
+  "scripts": {
+    "test": "python -m unittest discover -s tests"
+  },
+  "private": true,
+  "license": "MIT"
+}
