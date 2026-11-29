@@ -60,7 +60,9 @@ if (!existsSync(entry)) {
 }
 
 const command = tool.python ? (process.platform === 'win32' ? 'python' : 'python3') : process.execPath;
-const result = spawnSync(command, [entry, ...(tool.sub ? [name] : []), ...args], {
+// A bare --help goes to the CLI without the tool name, because those CLIs print usage only at the top level.
+const helpOnly = args.length === 1 && (args[0] === '--help' || args[0] === '-h');
+const result = spawnSync(command, [entry, ...(tool.sub && !helpOnly ? [name] : []), ...args], {
   cwd: process.cwd(),
   stdio: 'inherit',
 });
